@@ -123,4 +123,9 @@ from production.products
 where category_id in (1 , 2 , 3);
 --------------------------------------
 --2.20
+
 --------------------------------------
+select *
+from sales.staff
+where staff_id = 1
+or phone is null;
